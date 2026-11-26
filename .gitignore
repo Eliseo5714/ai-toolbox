@@ -8,3 +8,6 @@ __pycache__/
 
 # Skill-creator eval workspaces — regenerable from skills/*/evals/evals.json
 cc-plugin/*-workspace/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
